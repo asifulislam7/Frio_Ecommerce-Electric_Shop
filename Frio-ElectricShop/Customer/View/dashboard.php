@@ -1,4 +1,3 @@
-
 <?php
 session_start();
 
@@ -8,6 +7,15 @@ if (!isset($_SESSION["customer_id"])) {
 }
 
 $customerName = $_SESSION["customer_name"];
+
+$cartCount = 0;
+
+if (isset($_SESSION["cart"])) {
+    foreach ($_SESSION["cart"] as $item) {
+        $cartCount += $item["qty"];
+    }
+}
+
 ?>
 
 <!DOCTYPE html>
@@ -40,7 +48,7 @@ $customerName = $_SESSION["customer_name"];
         </div>
 
         <div class="cart-header">
-            <a href="cart.php" class="view-cart-link">View Cart</a>
+            <a href="cart.php" class="view-cart-link">View Cart (<?php echo $cartCount; ?>) </a>
         </div>
 
     </div>
