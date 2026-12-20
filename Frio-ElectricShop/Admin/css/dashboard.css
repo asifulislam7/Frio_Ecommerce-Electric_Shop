@@ -1,0 +1,189 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+nav {
+    background-color: #172554;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    margin: 0;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-right a {
+    color: white;
+    text-decoration: none;
+    background-color: #334477;
+    padding: 10px 15px;
+}
+
+.container {
+    width: 85%;
+    margin: 40px auto;
+    flex: 1;
+}
+
+.container h1 {
+    color: #172554;
+}
+
+.container p {
+    color: #555;
+}
+
+.cards {
+    display: flex;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    background-color: white;
+    border: 2px solid #172554;
+    padding: 25px;
+    width: 33.33%;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.card h3 {
+    color: #172554;
+}
+
+.card h1 {
+    color: #2563eb;
+    font-size: 35px;
+}
+
+.card a {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin-top: 10px;
+}
+
+.card a:hover {
+    background-color: #172554;
+}
+
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+
+/* Table Styling */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 25px;
+    background: white;
+    border-radius: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #172554;
+    color: white;
+}
+
+tr:hover {
+    background: #f1f5fb;
+}
+
+/* Form Styling */
+
+.form-box {
+    background: white;
+    padding: 25px;
+    margin: 25px 0;
+    border: 1px solid #172554;
+    border-radius: 8px;
+    max-width: 500px;
+}
+
+.form-box label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 6px;
+}
+
+.form-box input,
+.form-box select,
+td select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.delete-btn {
+    background: #dc2626;
+}
+
+.delete-btn:hover {
+    background: #b91c1c;
+}
+
+.message {
+    padding: 12px;
+    background: #e0eafe;
+    color: #172554;
+    border-radius: 5px;
+    margin: 15px 0;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 25px;
+    color: #2563eb;
+    text-decoration: none;
+}
+
