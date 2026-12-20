@@ -1,0 +1,129 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #EAF0F8;
+    padding: 40px;
+    margin: 0;
+}
+
+.cart-container {
+    background-color: #F7F8FC;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 1000px;
+    margin: auto;
+    border: 1px solid #8CA8D8;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #465D91;
+    margin-bottom: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: white;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #A7B8D8;
+    text-align: center;
+}
+
+th {
+    background-color: #B8C9E8;
+    color: #26334D;
+}
+
+td {
+    color: #45516B;
+}
+
+td img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.qty-btn {
+    text-decoration: none;
+    background-color: #E6EAF7;
+    padding: 4px 10px;
+    border: 1px solid #8CA8D8;
+    color: #26334D;
+    border-radius: 3px;
+    font-weight: bold;
+}
+
+.qty-btn:hover {
+    background-color: #C5D4F0;
+}
+
+.quantity {
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+.remove-link {
+    color: #D9534F;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.remove-link:hover {
+    text-decoration: underline;
+}
+
+.total {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: right;
+    padding: 20px;
+    color: #465D91;
+}
+
+.cart-buttons {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.btn-main {
+    padding: 10px 18px;
+    text-decoration: none;
+    color: #26334D;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
+    margin: 5px;
+}
+
+.continue-btn {
+    background-color: #C5D4F0;
+    border: 1px solid #8CA8D8;
+}
+
+.clear-btn {
+    background-color: #788FC4;
+    color: white;
+}
+
+.checkout-btn {
+    background-color: #465D91;
+    color: white;
+}
+
+.btn-main:hover {
+    opacity: 0.85;
+}
+
+.shop-link {
+    color: #465D91;
+    font-weight: bold;
+    text-decoration: none;
+}
