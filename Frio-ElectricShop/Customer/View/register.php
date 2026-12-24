@@ -22,13 +22,13 @@
 
             <div class="form-group">
                 <label for="name">Full Name</label>
-                <input type="text" id="name" name="name" placeholder="John Doe">
+                <input type="text" id="name" name="name" placeholder="Enter your name">
                 <span class="error" id="nameError"></span>
             </div>
 
             <div class="form-group">
                 <label for="email">Email</label>
-                <input type="email" id="email" name="email" placeholder="you@example.com">
+                <input type="email" id="email" name="email" placeholder="Enter your email">
                 <span class="error" id="emailError"></span>
             </div>
 
